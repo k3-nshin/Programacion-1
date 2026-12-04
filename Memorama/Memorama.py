@@ -1,3 +1,4 @@
+# Este programa es un juego de Memorama en la consola.
 import numpy as np
 
 cantidad_pares= 8

@@ -1,3 +1,4 @@
+# Este programa es un juego de Blackjack en la consola.
 import random
 
 print("❤♦♣♠❤♦♣♠❤♦♣♠❤♦♣♠❤♦♣♠❤♦♣♠❤♦♣♠❤♦♣♠❤♦♣♠❤♦♣♠❤♦♣♠❤♦♣♠❤♦♣♠❤")
