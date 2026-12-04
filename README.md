@@ -7,5 +7,7 @@ encuentra en su propia carpeta.
 ## PROGRAMAS INCLUIDOS
 ### Blackjack
 Juego para un jugador que simula un juego de BLACKJACK.
+### Figuras
+Codigo que muestra differentes figuras hechas con asteriscos.
 ### Memorama
 Juego sobre encontrar pares.
